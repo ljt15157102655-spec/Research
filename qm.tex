@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{physics}
+\usepackage{bm}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{hyperref}
+
+\usepackage{titlesec}
+\usepackage{setspace}
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue
+}
+
+
+\setstretch{1.15}
+
+
+\titleformat{\section}
+{\Large\bfseries}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\large\bfseries}
+{\thesubsection}{0.5em}{}
+
+
+\newtcolorbox{conceptbox}{
+	colback=blue!5,
+	colframe=blue!60!black,
+	title=Important Concept,
+	fonttitle=\bfseries,
+	arc=3mm
+}
+
+
+\newtcolorbox{eqbox}{
+	colback=red!5,
+	colframe=red!70!black,
+	title=Key Equation,
+	fonttitle=\bfseries,
+	arc=3mm
+}
+
+
+\title{
+	\Huge \textbf{Quantum Mechanics} \\
+	\vspace{0.3cm}
+	\Large Lecture Notes
+}
+
+\author{
+	Richard Li
+}
+
+\date{\today}
+
+
+\begin{document}
+	
+	\maketitle
+	
+	\tableofcontents
+	
+	\newpage
+	
+
+	\section{The Wave Function}
+	
+	Quantum mechanics describes particles using a
+	wave function $\Psi(\mathbf r,t)$.
+	
+	
+	\begin{conceptbox}
+		The wave function contains all measurable
+		information about a quantum system.
+	\end{conceptbox}
+	
+	\vspace{0.4cm}
+	
+
+	\begin{eqbox}
+		\begin{equation}
+			i\hbar \frac{\partial}{\partial t}\Psi
+			=
+			\hat H \Psi
+		\end{equation}
+	\end{eqbox}
+	
+	This is the time-dependent Schrödinger equation.
+	
+		\subsection{Schrodinger Equation}
+	\subsection{Statistical Interpretation}
+	
+	The probability density is
+	
+	\[
+	|\Psi|^2
+	\]
+	
+	which gives the probability of finding a particle.
+	
+
+	\subsection{Probability}
+	
+	
+	
+	
+	\subsection{ The Uncertainty Principle}
+	
+	\begin{eqbox}
+		\begin{equation}
+			\Delta x \Delta p \geq \frac{\hbar}{2}
+		\end{equation}
+	\end{eqbox}
+	\section{Time Independent Equation}
+	
+\end{document}
